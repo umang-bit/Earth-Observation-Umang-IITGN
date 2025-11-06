@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# Model weights and large binaries
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Large data files
+*.tif
+*.zip
+*.tar
+*.gz
+*.npy
+*.npz
+data/rgb/
+data/*.tif
+data/*.zip
+data/*.tar
+
+# Jupyter and cache
+.ipynb_checkpoints/
+*.log
+*.DS_Store
+
+# System / temporary files
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Output figures (keep small ones only)
+visualisations/*.tif
+visualisations/*.mp4
